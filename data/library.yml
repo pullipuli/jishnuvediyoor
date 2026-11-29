@@ -900,3 +900,39 @@ books:
   publisher: DC Books
   isbn: '9789356433144'
   lang: ml
+- title: Sisters in Yellow
+  ml_title: ''
+  author: Mieko Kawakami
+  genre: Novel (translated)
+  publisher: Picador
+  isbn: '9781035024148'
+  lang: en
+- title: Best Classic Poems
+  ml_title: ''
+  author: Various
+  genre: Poetry
+  publisher: HarperCollins
+  isbn: '9789373072371'
+  cover: https://www.midlandbookshop.com/s/607fe93d7eafcac1f2c73ea4/6a92d67ef60f9e3f281c2df6/81bjuozx5xl-_sl1500_-480x480.jpg
+  lang: en
+- title: The Island of Lost Girls
+  ml_title: ''
+  author: Alex Marwood
+  genre: Thriller
+  publisher: Sphere
+  isbn: '9781408725498'
+  lang: en
+- title: The Pocket Rumi
+  ml_title: ''
+  author: Rumi (tr. Kabir Helminski)
+  genre: Poetry
+  publisher: Shambhala
+  isbn: '9781611804430'
+  lang: en
+- title: The Cat
+  ml_title: ''
+  author: Colette
+  genre: Novel (translated)
+  publisher: Vintage Classics
+  isbn: '9781529983609'
+  lang: en
